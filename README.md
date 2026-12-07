@@ -13,6 +13,7 @@ De viering: klok, *Vrede voor jou*, kaars aansteken, welkomslied (voor 1 tot 10 
 | `muziek/` | de liedjes |
 | `stem/kerst/` | de ingesproken tekst |
 | `video/kerstverhaal.mp4` | het kerstverhaal |
+| `sfeerviering-kerst.pdf` | de viering op papier (5 pagina's A4) om te printen |
 
 Er is geen bouwstap: de map wordt zoals hij is als statische website gepubliceerd (Vercel).
 
